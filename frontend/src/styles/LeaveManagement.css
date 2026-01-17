@@ -1,0 +1,119 @@
+/* Leave Management Styles */
+.leave-management {
+  padding: 20px;
+}
+
+.leave-management h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.leave-management button {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.leave-management button:hover {
+  background: #764ba2;
+}
+
+.form-container {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  border: 1px solid #eee;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-row input,
+.form-row select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 100px;
+  margin-bottom: 15px;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: #27ae60;
+  margin: 0;
+}
+
+.form-container button:hover {
+  background: #229954;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.data-table thead {
+  background: #667eea;
+  color: white;
+}
+
+.data-table th,
+.data-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table tbody tr:hover {
+  background: #f5f5f5;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #f39c12;
+  color: white;
+}
+
+.status.approved {
+  background: #27ae60;
+  color: white;
+}
+
+.status.rejected {
+  background: #e74c3c;
+  color: white;
+}
+
+.status.cancelled {
+  background: #95a5a6;
+  color: white;
+}

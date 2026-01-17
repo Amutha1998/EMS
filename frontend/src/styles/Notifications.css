@@ -1,0 +1,62 @@
+/* Notifications Styles */
+.notifications {
+  padding: 20px;
+}
+
+.notifications h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notification-item {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #667eea;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h4 {
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.notification-content p {
+  color: #666;
+  margin: 0 0 5px 0;
+  font-size: 14px;
+}
+
+.notification-content small {
+  color: #999;
+  font-size: 12px;
+}
+
+.notification-item button {
+  padding: 8px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.notification-item button:hover {
+  background: #2980b9;
+}
